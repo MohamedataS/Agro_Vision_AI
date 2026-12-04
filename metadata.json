@@ -1,0 +1,6 @@
+{
+  "name": "AgroVision AI",
+  "description": "An AI-powered agricultural helper that detects 38 plant leaf diseases using ResNet50, BLIP-2, and LLaVA architectures, integrated with Gemini for real-time natural language farming consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
